@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #9239ca 0%, #915bc7 100%);
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.bloco {
+    background: linear-gradient(135deg, #4e1472 0%, #bd80e6 100%);
+    backdrop-filter: blur(8px);
+    border-radius: 24px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    padding: 40px;
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.bloco h1 {
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 5px;
+    font-size: clamp(40px, 8vw, 75px);
+    color: aliceblue;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.bloco form {
+    padding: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: bold;
+    font-family: "Roboto Condensed", sans-serif;
+    color: #fff;
+    text-shadow: 1px 1px 2px #4b0974;
+    padding: 2px;
+    margin-bottom: 5px;
+}
+
+
+.form-group input,
+.form-group select {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    background: #fff;
+    transition: background 0.3s;
+    font-size: clamp(14px, 3vw, 18px);
+    font-family: "Roboto Condensed", sans-serif;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    background: rgba(241, 220, 255, 0.7);
+    outline: none;
+}
+
+.form-group input:hover,
+.form-group select:hover {
+    cursor: pointer;
+    background-color: #ffffffd6;
+}
+
+.form-group select {
+    color: #3f105c;
+    box-shadow: 0 2px 8px rgba(78, 20, 114, 0.08);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%233f105c" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>'); /* Adiciona seta personalizada */
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 20px;
+}
+
+button#agendar-btn {
+    padding: 15px 0;
+    display: block;
+    margin: 30px auto 0 auto;
+    border: 0;
+    border-radius: 50px;
+    font-size: clamp(16px, 4vw, 20px);
+    font-weight: bold;
+    font-family: "Roboto Condensed", sans-serif;
+    color: #4e1472;
+    background-color: #fff;
+    box-shadow: 0 4px 24px 0 rgba(78, 20, 114, 0.25), 0 1.5px 6px 0 rgba(0,0,0,0.10);
+    transition: 0.4s;
+    width: 60%;
+    max-width: 300px;
+}
+
+
+button#agendar-btn:hover {
+    cursor: pointer;
+    transform: scale(1.05); 
+    transition: 0.4s;
+    background-color: #8300d4;
+    color: #fff;
+}
+
+#lista-agendamentos {
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+}
+
+#lista-agendamentos h2 {
+    font-family: "Bebas Neue", sans-serif;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: clamp(28px, 6vw, 40px);
+    letter-spacing: 3px;
+}
+
+.agendamento-item {
+    background: rgba(255, 255, 255, 0.8);
+    color: #4e1472;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-family: "Roboto Condensed", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.agendamento-item p {
+    margin: 5px 0;
+    flex-basis: 100%;
+}
+
+@media (min-width: 600px) {
+    .agendamento-item p {
+        flex-basis: auto;
+        margin-right: 15px; 
+    }
+}
+
+.agendamento-item button {
+    padding: 8px 15px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+    margin-top: 10px; 
+}
+
+@media (min-width: 600px) {
+    .agendamento-item button {
+        margin-top: 0;
+    }
+}
+
+.agendamento-item button:hover {
+    background-color: #c0392b;
+}
+
